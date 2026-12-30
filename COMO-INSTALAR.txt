@@ -1,0 +1,18 @@
+ALFARRÁBIO SEM INTERNET
+
+No computador
+1. Extraia esta pasta para um lugar fixo, como Documentos.
+2. Abra o arquivo index.html no Chrome ou no Edge. Não precisa de internet.
+3. Não mude a pasta de lugar depois: o navegador guarda os livros ligados a esse endereço.
+
+No celular Android
+1. Coloque a pasta em uma hospedagem gratuita de sites, com endereço https
+   (GitHub Pages, Netlify ou Cloudflare Pages servem).
+2. Abra o endereço no Chrome do celular, com internet, uma única vez.
+3. No menu do Chrome, toque em "Adicionar à tela inicial" e depois em "Instalar".
+4. Pronto: o app abre pelo ícone, mesmo em modo avião.
+Só o aplicativo vai para a hospedagem. Seus livros ficam apenas no aparelho.
+
+Levar livros da versão online para esta
+Na versão online: menu > Ajustes e cópia > Salvar cópia.
+Aqui: menu > Ajustes e cópia > Abrir cópia.
